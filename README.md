@@ -2,14 +2,12 @@
 
 An endless-runner browser game in the spirit of the classic "dino run." A Greyhound, the Moravian University mascot, races through Bethlehem, PA, leaping over obstacles from the university and the Christmas City.
 
+**Every graphic and sound is generated in code.** The art is drawn with Canvas 2D paths and the audio is synthesized with the Web Audio API. There are no image or audio files.
+
 ## The Prompt
 
 Here is the prompt that was used to generate this game:
 > I want you to create a simple web based game. The game should use entirely generated assets for graphics and sound. The game should feature a greyhound (based on the Moravian University mascot) running along the ground, jumping over obstacles when the user presses the space bar. The obstacles should be items related to the University or the city of Bethlehem PA. This will be in the style of the Google Dino-Run game, or flappy bird. The game should use assets and a color scheme derived from and meaningful to Moravian University, such as Moravian Stars, and Moravian university's branding.
-
-
-
-**Every graphic and sound is generated in code.** The art is drawn with Canvas 2D paths and the audio is synthesized with the Web Audio API. There are no image or audio files.
 
 ## Play
 
