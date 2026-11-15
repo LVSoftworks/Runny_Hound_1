@@ -9,6 +9,13 @@ An endless-runner browser game in the spirit of the classic "dino run." A Greyho
 Here is the prompt that was used to generate this game:
 > I want you to create a simple web based game. The game should use entirely generated assets for graphics and sound. The game should feature a greyhound (based on the Moravian University mascot) running along the ground, jumping over obstacles when the user presses the space bar. The obstacles should be items related to the University or the city of Bethlehem PA. This will be in the style of the Google Dino-Run game, or flappy bird. The game should use assets and a color scheme derived from and meaningful to Moravian University, such as Moravian Stars, and Moravian university's branding.
 
+Compare it with [the prompt that started Runny Hound 2](https://github.com/msarro/Runny_Hound_2#the-prompt).
+
+## Play it online
+
+- **Runny Hound 1**, this version: [lvsoftworks.com/demos/runny_hound_1](https://lvsoftworks.com/demos/runny_hound_1)
+- **Runny Hound 2**, the same game rebuilt with development guardrails: [play it](https://lvsoftworks.com/demos/runny_hound_2) · [source](https://github.com/msarro/Runny_Hound_2)
+
 ## Play
 
 Open `index.html` in any modern browser. No build step and no server are needed.
